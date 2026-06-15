@@ -1,4 +1,4 @@
-# BrightnessControl
+# TrayBrightnessControl
 
 A lightweight Windows 11 system tray app for controlling monitor brightness - like EarTrumpet, but for displays.
 
